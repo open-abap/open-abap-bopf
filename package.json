@@ -1,0 +1,22 @@
+{
+  "name": "open-abap-bopf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "open-abap-bopf",
+  "scripts": {
+    "test": "abaplint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-abap/open-abap-bopf.git"
+  },
+  "author": "",
+  "license": "",
+  "bugs": {
+    "url": "https://github.com/open-abap/open-abap-bopf/issues"
+  },
+  "homepage": "https://github.com/open-abap/open-abap-bopf#readme",
+  "dependencies": {
+    "@abaplint/cli": "^2.120.122"
+  }
+}
