@@ -1,0 +1,3 @@
+INTERFACE /bobf/if_frw_read PUBLIC.
+
+ENDINTERFACE.
